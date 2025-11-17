@@ -1,0 +1,44 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# ---- Virtual env ----
+venv/
+.env/
+
+# ---- IDE files ----
+.vscode/
+.idea/
+
+# ---- Env vars file ----
+.env
+
+# ---- SQLite database ----
+*.db
+*.sqlite3
+
+# ---- Byte-compiled ----
+*.log
+
+# ---- Cache ----
+.cache/
+.pytest_cache/
+
+# ---- FastAPI / Uvicorn ----
+*.pid
+
+# ---- Distribution / Packaging ----
+build/
+dist/
+*.egg-info/
+
+# ---- Migrations (se usar futuramente Alembic) ----
+alembic/
+alembic.ini
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
